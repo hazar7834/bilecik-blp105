@@ -1,5 +1,6 @@
 # BLP105 - Database and Management Systems
 This repo is for my database and management systems course.
+- [Download ZIP](https://github.com/hazar7834/bilecik-blp105/archive/refs/heads/main.zip)
 - [Create database](./CreateDatabase.sql)
 - [Drop database](./DropDatabase.sql)
 - [Create table](./CreateTable.sql)
@@ -8,3 +9,4 @@ This repo is for my database and management systems course.
 - [Insert row](./InsertRow.sql)
 - [Update row](./UpdateRow.sql)
 - [Delete row](./DeleteRow.sql)
+
